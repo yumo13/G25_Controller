@@ -12,27 +12,27 @@
 			containerPortal = AD7E23E62E982BFA00ED494C /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = AD7E23ED2E982BFA00ED494C;
-			remoteInfo = G25Controller;
+			remoteInfo = G25_Controller;
 		};
 		AD7E24092E982BFD00ED494C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = AD7E23E62E982BFA00ED494C /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = AD7E23ED2E982BFA00ED494C;
-			remoteInfo = G25Controller;
+			remoteInfo = G25_Controller;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		AD7E23EE2E982BFA00ED494C /* G25Controller.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = G25Controller.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		AD7E23FE2E982BFD00ED494C /* G25ControllerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = G25ControllerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		AD7E24082E982BFD00ED494C /* G25ControllerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = G25ControllerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD7E23EE2E982BFA00ED494C /* G25_Controller.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = G25_Controller.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD7E23FE2E982BFD00ED494C /* G25_ControllerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = G25_ControllerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD7E24082E982BFD00ED494C /* G25_ControllerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = G25_ControllerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		AD7E23F02E982BFA00ED494C /* G25Controller */ = {
+		AD7E23F02E982BFA00ED494C /* G25_Controller */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = G25Controller;
+			path = G25_Controller;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -66,16 +66,16 @@
 			isa = PBXGroup;
 			children = (
 				AD7E23EF2E982BFA00ED494C /* Products */,
-				AD7E23F02E982BFA00ED494C /* G25Controller */,
+				AD7E23F02E982BFA00ED494C /* G25_Controller */,
 			);
 			sourceTree = "<group>";
 		};
 		AD7E23EF2E982BFA00ED494C /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				AD7E23EE2E982BFA00ED494C /* G25Controller.app */,
-				AD7E23FE2E982BFD00ED494C /* G25ControllerTests.xctest */,
-				AD7E24082E982BFD00ED494C /* G25ControllerUITests.xctest */,
+				AD7E23EE2E982BFA00ED494C /* G25_Controller.app */,
+				AD7E23FE2E982BFD00ED494C /* G25_ControllerTests.xctest */,
+				AD7E24082E982BFD00ED494C /* G25_ControllerUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -83,9 +83,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		AD7E23ED2E982BFA00ED494C /* G25Controller */ = {
+		AD7E23ED2E982BFA00ED494C /* G25_Controller */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AD7E24122E982BFD00ED494C /* Build configuration list for PBXNativeTarget "G25Controller" */;
+			buildConfigurationList = AD7E24122E982BFD00ED494C /* Build configuration list for PBXNativeTarget "G25_Controller" */;
 			buildPhases = (
 				AD7E23EA2E982BFA00ED494C /* Sources */,
 				AD7E23EB2E982BFA00ED494C /* Frameworks */,
@@ -96,18 +96,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				AD7E23F02E982BFA00ED494C /* G25Controller */,
+				AD7E23F02E982BFA00ED494C /* G25_Controller */,
 			);
-			name = G25Controller;
+			name = G25_Controller;
 			packageProductDependencies = (
 			);
-			productName = G25Controller;
-			productReference = AD7E23EE2E982BFA00ED494C /* G25Controller.app */;
+			productName = G25_Controller;
+			productReference = AD7E23EE2E982BFA00ED494C /* G25_Controller.app */;
 			productType = "com.apple.product-type.application";
 		};
-		AD7E23FD2E982BFD00ED494C /* G25ControllerTests */ = {
+		AD7E23FD2E982BFD00ED494C /* G25_ControllerTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AD7E24152E982BFD00ED494C /* Build configuration list for PBXNativeTarget "G25ControllerTests" */;
+			buildConfigurationList = AD7E24152E982BFD00ED494C /* Build configuration list for PBXNativeTarget "G25_ControllerTests" */;
 			buildPhases = (
 				AD7E23FA2E982BFD00ED494C /* Sources */,
 				AD7E23FB2E982BFD00ED494C /* Frameworks */,
@@ -118,16 +118,16 @@
 			dependencies = (
 				AD7E24002E982BFD00ED494C /* PBXTargetDependency */,
 			);
-			name = G25ControllerTests;
+			name = G25_ControllerTests;
 			packageProductDependencies = (
 			);
-			productName = G25ControllerTests;
-			productReference = AD7E23FE2E982BFD00ED494C /* G25ControllerTests.xctest */;
+			productName = G25_ControllerTests;
+			productReference = AD7E23FE2E982BFD00ED494C /* G25_ControllerTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		AD7E24072E982BFD00ED494C /* G25ControllerUITests */ = {
+		AD7E24072E982BFD00ED494C /* G25_ControllerUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AD7E24182E982BFD00ED494C /* Build configuration list for PBXNativeTarget "G25ControllerUITests" */;
+			buildConfigurationList = AD7E24182E982BFD00ED494C /* Build configuration list for PBXNativeTarget "G25_ControllerUITests" */;
 			buildPhases = (
 				AD7E24042E982BFD00ED494C /* Sources */,
 				AD7E24052E982BFD00ED494C /* Frameworks */,
@@ -138,11 +138,11 @@
 			dependencies = (
 				AD7E240A2E982BFD00ED494C /* PBXTargetDependency */,
 			);
-			name = G25ControllerUITests;
+			name = G25_ControllerUITests;
 			packageProductDependencies = (
 			);
-			productName = G25ControllerUITests;
-			productReference = AD7E24082E982BFD00ED494C /* G25ControllerUITests.xctest */;
+			productName = G25_ControllerUITests;
+			productReference = AD7E24082E982BFD00ED494C /* G25_ControllerUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -168,7 +168,7 @@
 					};
 				};
 			};
-			buildConfigurationList = AD7E23E92E982BFA00ED494C /* Build configuration list for PBXProject "G25Controller" */;
+			buildConfigurationList = AD7E23E92E982BFA00ED494C /* Build configuration list for PBXProject "G25_Controller" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -182,9 +182,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				AD7E23ED2E982BFA00ED494C /* G25Controller */,
-				AD7E23FD2E982BFD00ED494C /* G25ControllerTests */,
-				AD7E24072E982BFD00ED494C /* G25ControllerUITests */,
+				AD7E23ED2E982BFA00ED494C /* G25_Controller */,
+				AD7E23FD2E982BFD00ED494C /* G25_ControllerTests */,
+				AD7E24072E982BFD00ED494C /* G25_ControllerUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -240,12 +240,12 @@
 /* Begin PBXTargetDependency section */
 		AD7E24002E982BFD00ED494C /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = AD7E23ED2E982BFA00ED494C /* G25Controller */;
+			target = AD7E23ED2E982BFA00ED494C /* G25_Controller */;
 			targetProxy = AD7E23FF2E982BFD00ED494C /* PBXContainerItemProxy */;
 		};
 		AD7E240A2E982BFD00ED494C /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = AD7E23ED2E982BFA00ED494C /* G25Controller */;
+			target = AD7E23ED2E982BFA00ED494C /* G25_Controller */;
 			targetProxy = AD7E24092E982BFD00ED494C /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -381,7 +381,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"G25Controller/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"G25_Controller/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "BLEでROS2ノードにデータを送信します";
@@ -411,7 +411,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"G25Controller/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"G25_Controller/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "BLEでROS2ノードにデータを送信します";
@@ -443,12 +443,12 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = yumo13.G25ControllerTests;
+				PRODUCT_BUNDLE_IDENTIFIER = yumo13.G25_ControllerTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/G25Controller.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/G25Controller";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/G25_Controller.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/G25_Controller";
 			};
 			name = Debug;
 		};
@@ -461,12 +461,12 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = yumo13.G25ControllerTests;
+				PRODUCT_BUNDLE_IDENTIFIER = yumo13.G25_ControllerTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/G25Controller.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/G25Controller";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/G25_Controller.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/G25_Controller";
 			};
 			name = Release;
 		};
@@ -477,12 +477,12 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = yumo13.G25ControllerUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = yumo13.G25_ControllerUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = G25Controller;
+				TEST_TARGET_NAME = G25_Controller;
 			};
 			name = Debug;
 		};
@@ -493,19 +493,19 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = yumo13.G25ControllerUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = yumo13.G25_ControllerUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = G25Controller;
+				TEST_TARGET_NAME = G25_Controller;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		AD7E23E92E982BFA00ED494C /* Build configuration list for PBXProject "G25Controller" */ = {
+		AD7E23E92E982BFA00ED494C /* Build configuration list for PBXProject "G25_Controller" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AD7E24102E982BFD00ED494C /* Debug */,
@@ -514,7 +514,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AD7E24122E982BFD00ED494C /* Build configuration list for PBXNativeTarget "G25Controller" */ = {
+		AD7E24122E982BFD00ED494C /* Build configuration list for PBXNativeTarget "G25_Controller" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AD7E24132E982BFD00ED494C /* Debug */,
@@ -523,7 +523,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AD7E24152E982BFD00ED494C /* Build configuration list for PBXNativeTarget "G25ControllerTests" */ = {
+		AD7E24152E982BFD00ED494C /* Build configuration list for PBXNativeTarget "G25_ControllerTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AD7E24162E982BFD00ED494C /* Debug */,
@@ -532,7 +532,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AD7E24182E982BFD00ED494C /* Build configuration list for PBXNativeTarget "G25ControllerUITests" */ = {
+		AD7E24182E982BFD00ED494C /* Build configuration list for PBXNativeTarget "G25_ControllerUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				AD7E24192E982BFD00ED494C /* Debug */,
